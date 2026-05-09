@@ -40,7 +40,10 @@ public class QuotePostService {
         if(textEmpty && imageEmpty) {
             throw new BadRequestException("Not a valid Quote");
         }
-        String imageUrl = fileStorageService.storeFile(image);
+        String imageUrl = null;
+        if (image != null && !image.isEmpty()) {
+            imageUrl = fileStorageService.storeFile(image);
+        }
 
         QuotePost post = new QuotePost();
         post.setQuoteText(request.getQuoteText());
