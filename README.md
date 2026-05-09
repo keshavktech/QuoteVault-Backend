@@ -1,3 +1,4 @@
+<img width="1490" height="646" alt="Screenshot 2026-05-09 224408" src="https://github.com/user-attachments/assets/249184f1-a5e5-45e4-a937-f84f0e786881" />
 # QuoteVault Backend 🔐
 
 A secure, scalable REST API for a quote sharing platform built with Spring Boot.
